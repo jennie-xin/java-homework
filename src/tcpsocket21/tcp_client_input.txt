@@ -1,0 +1,4 @@
+Hello Server
+How are you?
+This is a test message
+bye

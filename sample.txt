@@ -1,0 +1,6 @@
+Hello World
+This is a sample text file.
+It contains multiple lines.
+We will count the words in this file.
+
+Java programming is fun!
